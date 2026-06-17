@@ -1,10 +1,10 @@
 {
     "version":2,
     "builds":[
-        {"src":"galaxy.py","use": "@vercel/python"}
+        {"src":"app.py","use": "@vercel/python"}
     ],
     
     "routes": [
-        {"src":"/(.*)", "dest":"galaxy.py"}
+        {"src":"/(.*)", "dest":"app.py"}
     ]
 }
